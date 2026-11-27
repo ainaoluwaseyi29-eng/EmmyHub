@@ -1,0 +1,720 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aina Oluwaseyi Emmanuel | Online Course and LMS Expert</title><meta name="description" content="Aina Oluwaseyi Emmanuel builds online courses and sets up LMS platforms that learners finish."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"><style>/* Layout: cream header with dark top strip, dark hero, orange ticker, light content bands, dark process band, dark footer. */
+:root{
+  --cream:#f7f4e8;
+  --cream-2:#ece6d2;
+  --brown:#2b1c14;
+  --brown-2:#3b281d;
+  --orange:#d4430f;
+  --orange-d:#b53509;
+  --ink:#2b1c14;
+  --muted:#6f6055;
+  --line:rgba(43,28,20,.14);
+  --white:#ffffff;
+  --font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.12;letter-spacing:-.02em;font-weight:800;text-wrap:balance}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+.icon{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+.wrap{width:100%;max-width:1240px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.section{padding-block:clamp(60px,8vw,108px)}
+.center{text-align:center}
+.muted{color:var(--muted)}
+.lead{font-size:1.08rem;max-width:56ch}
+
+/* eyebrow with small crossed ornaments */
+.eyebrow{display:inline-flex;align-items:center;gap:.65rem;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--orange)}
+.eyebrow::before,.eyebrow::after{content:"";width:10px;height:10px;background:linear-gradient(45deg,transparent 43%,currentColor 43% 57%,transparent 57%),linear-gradient(-45deg,transparent 43%,currentColor 43% 57%,transparent 57%)}
+.sec-head{display:grid;gap:.9rem;margin-bottom:clamp(28px,4vw,52px)}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.9rem)}
+.sec-head.center{justify-items:center}
+.sec-head p{color:var(--muted);max-width:58ch}
+
+/* buttons: label with an arrow tab at the end */
+.btn{display:inline-flex;align-items:stretch;background:var(--orange);color:#fff;border:2px solid var(--orange);border-radius:10px;font-weight:700;font-size:.95rem;overflow:hidden;cursor:pointer;transition:background .25s,border-color .25s,transform .25s,box-shadow .25s;line-height:1.2}
+.btn .tx{padding:.85rem 1.25rem;display:flex;align-items:center}
+.btn .ar{display:grid;place-items:center;width:46px;background:#fff;color:var(--orange);transition:background .25s,color .25s}
+.btn .ar .icon{transition:transform .3s}
+.btn:hover{background:var(--orange-d);border-color:var(--orange-d);transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(212,67,15,.7)}
+.btn:hover .ar .icon{transform:translateX(4px)}
+.btn.line{background:transparent;color:inherit;border-color:var(--orange)}
+.btn.line .ar{background:var(--orange);color:#fff}
+.btn.line:hover{background:var(--orange);color:#fff;border-color:var(--orange)}
+.btn.line:hover .ar{background:#fff;color:var(--orange)}
+.btn.on-dark.line{color:#fff}
+.btn.small .tx{padding:.65rem 1rem}
+.btn.small .ar{width:40px}
+
+/* header */
+.site-header{position:relative;z-index:30;background:var(--cream);border-radius:0 0 34px 34px;box-shadow:0 14px 30px -22px rgba(43,28,20,.55)}
+.topbar{background:var(--brown);color:#eadfce;font-size:.8rem;margin-inline:clamp(0px,1.5vw,22px);border-radius:0 0 16px 16px}
+.topbar-in{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:.6rem}
+.topbar .live{display:inline-flex;align-items:center;gap:.55rem}
+.topbar .live i{width:8px;height:8px;border-radius:50%;background:#ff7a45;box-shadow:0 0 0 0 rgba(255,122,69,.7);animation:pulse 2.2s infinite}
+.topbar .soc{display:flex;align-items:center;gap:1.1rem}
+.topbar .soc a{display:inline-flex;align-items:center;gap:.4rem;opacity:.9;transition:color .2s,opacity .2s}
+.topbar .soc a:hover{color:#ff9a6f;opacity:1}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:1rem}
+.logo{display:inline-flex;align-items:center;gap:.65rem;font-weight:800;font-size:1.35rem;letter-spacing:-.03em}
+.logo-mark{width:40px;height:40px;border-radius:12px;background:var(--orange);color:#fff;display:grid;place-items:center}
+.logo-mark svg{width:24px;height:24px}
+.logo small{display:block;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:2px}
+.nav-wrap{display:flex;align-items:center;gap:1.6rem}
+.nav{display:flex;gap:.2rem}
+.nav>li{position:relative}
+.nl{display:flex;align-items:center;gap:.3rem;padding:.65rem .9rem;font-weight:600;font-size:.95rem;border-radius:9px;transition:color .2s;position:relative;background:none;border:0;cursor:pointer;color:inherit}
+.nl .icon{width:1em;height:1em}
+.nl:hover,.nl.active{color:var(--orange)}
+.nl.active::after{content:"";position:absolute;left:.9rem;right:.9rem;bottom:.25rem;height:2px;background:var(--orange);border-radius:2px}
+.dd{position:absolute;top:100%;left:0;min-width:250px;background:#fff;border-radius:16px;box-shadow:0 24px 50px -20px rgba(43,28,20,.45);padding:.55rem;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s}
+.has-dd:hover .dd,.has-dd:focus-within .dd{opacity:1;visibility:visible;transform:none}
+.dd a{display:flex;align-items:center;gap:.7rem;padding:.6rem .75rem;border-radius:10px;font-size:.9rem;font-weight:600;transition:background .2s,color .2s}
+.dd a:hover{background:var(--cream);color:var(--orange)}
+.dd a .icon{color:var(--orange)}
+.nav-toggle{display:none;width:46px;height:46px;border-radius:12px;border:2px solid var(--orange);background:transparent;color:var(--orange);place-items:center;cursor:pointer}
+
+/* hero */
+.hero{background:var(--brown);color:#fff;margin-top:-34px;padding-top:calc(34px + clamp(44px,6vw,84px));position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 60% at 82% 28%,rgba(212,67,15,.34),transparent 70%),radial-gradient(40% 45% at 8% 100%,rgba(212,67,15,.16),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(to bottom,#000,transparent 80%);mask-image:linear-gradient(to bottom,#000,transparent 80%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(2rem,5vw,4.5rem);align-items:center;padding-bottom:clamp(36px,5vw,64px)}
+.hero h1{font-size:clamp(2.2rem,4.6vw,3.9rem);margin-block:1.1rem 1.3rem}
+.hero h1 em{font-style:normal;color:#ff8a58}
+.hero .lead{color:#e4d8c7}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+.stats{display:flex;flex-wrap:wrap;gap:1rem 3rem;margin-top:2.6rem}
+.stat b{display:block;font-size:clamp(2rem,3.4vw,2.8rem);font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stat span{font-size:.85rem;color:#cdbfae}
+.info-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;border-top:1px solid rgba(255,255,255,.15);padding-block:1.7rem}
+.info{display:flex;align-items:center;gap:.9rem;min-width:0}
+.info .ic{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);display:grid;place-items:center;color:#ff8a58;flex:none}
+.info b{display:block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#cdbfae;font-weight:700}
+.info span{display:block;font-weight:600;overflow-wrap:anywhere}
+
+/* hero visual: course player mock */
+.hero-visual{position:relative;padding:18px}
+.mock{background:#fbf8ef;color:var(--ink);border-radius:20px;box-shadow:0 50px 90px -34px rgba(0,0,0,.75);overflow:hidden;transform:rotate(1.6deg);animation:bob 7s ease-in-out infinite}
+.mock-bar{display:flex;gap:6px;align-items:center;padding:.7rem .9rem;background:var(--cream-2)}
+.mock-bar i{width:9px;height:9px;border-radius:50%;background:#cbbfa6}
+.mock-bar span{margin-left:.7rem;font-size:.7rem;color:var(--muted);font-weight:600}
+.mock-body{display:grid;grid-template-columns:170px 1fr;min-height:300px}
+.mock-side{padding:1rem;border-right:1px solid var(--line);display:grid;gap:.5rem;align-content:start;font-size:.74rem}
+.mock-side h5{margin:0 0 .3rem;font-size:.78rem}
+.les{display:flex;align-items:center;gap:.5rem;padding:.45rem .55rem;border-radius:8px;background:var(--cream)}
+.les .icon{width:14px;height:14px;color:var(--orange)}
+.les.cur{background:var(--orange);color:#fff}
+.les.cur .icon{color:#fff}
+.les.todo{opacity:.55;background:transparent;border:1px dashed var(--line)}
+.mock-main{padding:1rem;display:grid;gap:.8rem;align-content:start}
+.screen{aspect-ratio:16/9;border-radius:12px;background:linear-gradient(135deg,var(--brown-2),var(--brown));position:relative;display:grid;place-items:center;overflow:hidden}
+.screen::before{content:"";position:absolute;width:140%;height:140%;background:radial-gradient(circle at 70% 20%,rgba(212,67,15,.55),transparent 55%)}
+.play{position:relative;width:54px;height:54px;border-radius:50%;background:#fff;color:var(--orange);display:grid;place-items:center}
+.play .icon{width:22px;height:22px;fill:currentColor;stroke:none;margin-left:3px}
+.bar{height:7px;border-radius:5px;background:var(--cream-2);overflow:hidden}
+.bar i{display:block;height:100%;width:58%;background:var(--orange);border-radius:5px;animation:fill 3.4s ease-in-out infinite alternate}
+.mock-main h6{margin:0;font-size:.9rem}
+.mock-main p{font-size:.72rem;color:var(--muted)}
+.chip-f{position:absolute;display:flex;align-items:center;gap:.55rem;background:#fff;color:var(--ink);padding:.6rem .85rem;border-radius:14px;box-shadow:0 20px 40px -18px rgba(0,0,0,.6);font-size:.78rem;font-weight:700;animation:bob 5.5s ease-in-out infinite}
+.chip-f .icon{color:var(--orange)}
+.chip-f.a{left:-6px;bottom:44px;animation-delay:-1.5s}
+.chip-f.b{right:-2px;top:2px;animation-delay:-3s}
+
+/* ticker */
+.ticker{background:var(--orange);color:#fff;overflow:hidden;white-space:nowrap;padding-block:1.05rem}
+.ticker-track{display:inline-flex;animation:tick 34s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-item{display:inline-flex;align-items:center;gap:.9rem;font-size:1.4rem;font-weight:700;padding-right:2.6rem}
+.ticker-item .icon{width:1.4rem;height:1.4rem;opacity:.9}
+.ticker-item::after{content:"";width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.55);margin-left:1.2rem}
+
+/* about split */
+.split{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.portrait{position:relative;aspect-ratio:1/1.08;border-radius:28px;background:linear-gradient(155deg,var(--brown-2),var(--brown));overflow:hidden;display:grid;place-items:center;isolation:isolate}
+.portrait::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 70% at 80% 15%,rgba(212,67,15,.5),transparent 65%);z-index:-1}
+.portrait .mono{font-size:clamp(5.5rem,15vw,10rem);font-weight:800;letter-spacing:-.06em;color:rgba(255,255,255,.93);line-height:1}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tagcard{position:absolute;left:18px;bottom:18px;right:18px;background:var(--cream);color:var(--ink);border-radius:16px;padding:.9rem 1.1rem;display:flex;gap:.8rem;align-items:center;font-size:.88rem;font-weight:600;line-height:1.35}
+.tagcard .icon{color:var(--orange);width:1.6rem;height:1.6rem}
+.about-copy h2{font-size:clamp(1.9rem,3.4vw,2.8rem);margin-block:.9rem 1.1rem}
+.about-copy>p{color:var(--muted);max-width:60ch}
+.why-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem 1.6rem;margin-block:2rem 2.2rem}
+.why{display:flex;gap:.9rem;align-items:flex-start;min-width:0}
+.why .ic{width:48px;height:48px;border-radius:13px;background:var(--cream-2);color:var(--orange);display:grid;place-items:center;flex:none;transition:background .3s,color .3s,transform .3s}
+.why:hover .ic{background:var(--orange);color:#fff;transform:rotate(-6deg)}
+.why h3{font-size:1rem;margin-bottom:.2rem;letter-spacing:-.01em}
+.why p{font-size:.88rem;color:var(--muted);line-height:1.5}
+
+/* service panels */
+.panels{display:flex;gap:14px;height:clamp(440px,62vh,580px)}
+.panel{position:relative;flex:1 1 0;min-width:0;border-radius:20px;overflow:hidden;cursor:pointer;color:#fff;background:var(--g);transition:flex-grow .65s cubic-bezier(.3,.7,.2,1);isolation:isolate}
+.panel.active{flex-grow:5}
+.panel::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px);z-index:-2}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,12,8,.78),rgba(20,12,8,.05) 62%);z-index:-1}
+.panel .big{position:absolute;top:22px;left:22px;width:96px;height:96px;opacity:.2;stroke-width:1.2;transition:opacity .4s,transform .6s}
+.panel.active .big{opacity:.34;transform:scale(1.15) rotate(-5deg)}
+.p-title{position:absolute;right:20px;top:24px;writing-mode:vertical-rl;font-size:1.3rem;font-weight:700;white-space:nowrap;letter-spacing:-.01em}
+.p-body{position:absolute;left:24px;bottom:24px;right:74px;opacity:0;transform:translateY(16px);transition:opacity .35s,transform .45s;pointer-events:none}
+.panel.active .p-body{opacity:1;transform:none;transition-delay:.25s;pointer-events:auto}
+.p-num{font-size:2.8rem;font-weight:800;line-height:1;margin-bottom:.7rem;letter-spacing:-.04em}
+.p-body p{font-size:.92rem;color:#f0e6d8;max-width:34ch;line-height:1.55;margin-bottom:1rem}
+.p-body a{display:inline-flex;gap:.5rem;align-items:center;font-weight:700;font-size:.9rem;border-bottom:2px solid #ff8a58;padding-bottom:2px}
+.g1{--g:linear-gradient(160deg,#6a3315,#2b1c14)}
+.g2{--g:linear-gradient(160deg,#4a2d1e,#1f140e)}
+.g3{--g:linear-gradient(160deg,#b53509,#3b1b0e)}
+.g4{--g:linear-gradient(160deg,#5b3b27,#2b1c14)}
+.g5{--g:linear-gradient(160deg,#8a3a14,#2b1c14)}
+.g6{--g:linear-gradient(160deg,#3b281d,#16100b)}
+
+/* timeline */
+.tl-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.tl-head .sec-head{margin:0}
+.tl-arrows{display:flex;gap:.6rem}
+.tl-btn{width:48px;height:48px;border-radius:12px;border:2px solid var(--orange);color:var(--orange);background:transparent;display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s}
+.tl-btn:hover{background:var(--orange);color:#fff}
+.tl-track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:2.2rem .6rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tl-track::-webkit-scrollbar{display:none}
+.tl-card{flex:0 0 min(310px,82%);scroll-snap-align:start;position:relative;border-top:2px solid var(--line);padding-top:1.6rem;display:grid;gap:.8rem;align-content:start}
+.tl-card::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 6px rgba(212,67,15,.18)}
+.tl-art{height:130px;border-radius:16px;background:linear-gradient(150deg,var(--brown-2),var(--brown));color:#ff8a58;display:grid;place-items:center;transition:transform .4s}
+.tl-art .icon{width:44px;height:44px;stroke-width:1.5}
+.tl-card:hover .tl-art{transform:translateY(-6px)}
+.tl-card .yr{font-size:.8rem;font-weight:700;color:var(--orange);letter-spacing:.08em}
+.tl-card h3{font-size:1.15rem}
+.tl-card p{color:var(--muted);font-size:.92rem;line-height:1.55}
+
+/* process (dark) */
+.dark{background:var(--brown);color:#fff;position:relative}
+.dark .sec-head p{color:#d3c6b4}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.pcard{background:var(--cream);color:var(--ink);border-radius:22px;padding:1.4rem;display:flex;flex-direction:column;gap:1.1rem;transition:transform .35s,box-shadow .35s}
+.pcard:hover{transform:translateY(-10px);box-shadow:0 30px 50px -28px rgba(0,0,0,.7)}
+.pc-top{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.pc-top h3{font-size:1.25rem}
+.pc-top .icon{width:34px;height:34px;color:var(--orange);stroke-width:1.5}
+.pc-art{height:120px;border-radius:14px;background:var(--cream-2);position:relative;overflow:hidden;display:grid;place-items:center}
+.pc-art b{font-size:5.2rem;font-weight:800;color:rgba(212,67,15,.16);letter-spacing:-.06em;line-height:1}
+.pc-art .icon{position:absolute;width:46px;height:46px;color:var(--orange);stroke-width:1.5}
+.checks{display:grid;gap:.7rem}
+.checks li{display:flex;gap:.65rem;align-items:flex-start;font-size:.9rem;color:#4a3b31;line-height:1.45}
+.checks li::before{content:"";width:18px;height:18px;border-radius:50%;flex:none;margin-top:2px;background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/11px no-repeat}
+.checks.light li{color:var(--ink)}
+
+/* blog cards */
+.blog-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:20px}
+.bcard{position:relative;border-radius:22px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s}
+.bcard:hover{transform:translateY(-6px);box-shadow:0 26px 44px -28px rgba(43,28,20,.5)}
+.b-art{position:relative;min-height:190px;background:var(--g);color:#fff;display:grid;place-items:center;overflow:hidden;isolation:isolate}
+.b-art::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 20px);z-index:-1}
+.b-art .icon{width:64px;height:64px;stroke-width:1.2;opacity:.55;transition:transform .5s}
+.bcard:hover .b-art .icon{transform:scale(1.15) rotate(-6deg)}
+.badge{position:absolute;top:14px;right:14px;background:var(--cream);color:var(--ink);font-size:.72rem;font-weight:700;padding:.3rem .65rem;border-radius:8px}
+.b-body{padding:1.3rem 1.4rem 1.5rem;display:grid;gap:.6rem;align-content:start}
+.b-body .cat{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--orange)}
+.b-body h3{font-size:1.15rem;letter-spacing:-.01em}
+.b-body p{font-size:.9rem;color:var(--muted);line-height:1.55}
+.b-body .more{display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;font-weight:700;color:var(--muted)}
+.bcard.feat{grid-row:span 2;background:var(--brown);color:#fff}
+.bcard.feat .b-art{flex:1;min-height:300px}
+.bcard.feat .b-body p,.bcard.feat .b-body .more{color:#d3c6b4}
+.bcard.feat .b-body h3{font-size:1.5rem}
+.bcard.row{flex-direction:row}
+.bcard.row .b-art{flex:0 0 38%;min-height:0}
+.bgrid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+
+/* CTA */
+.cta{background:var(--brown);color:#fff;border-radius:32px;overflow:hidden;position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:clamp(28px,5vw,64px);isolation:isolate}
+.cta::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 70% at 90% 50%,rgba(212,67,15,.4),transparent 70%);z-index:-1}
+.cta h2{font-size:clamp(1.9rem,3.6vw,2.9rem);margin-block:.9rem 1rem}
+.cta p{color:#dccfbd;max-width:46ch}
+.cta .hero-cta{margin-top:1.8rem}
+.board{background:#fbf8ef;color:var(--ink);border-radius:22px;padding:1.4rem;box-shadow:0 40px 70px -30px rgba(0,0,0,.7);transform:rotate(2.5deg);transition:transform .5s}
+.cta:hover .board{transform:rotate(0)}
+.board h4{font-size:1rem;margin-bottom:1rem;display:flex;align-items:center;gap:.6rem}
+.board h4 .icon{color:var(--orange)}
+.board .checks{gap:.8rem}
+.board .checks li{font-weight:600;font-size:.92rem}
+
+/* footer */
+.site-footer{background:var(--brown);color:#e6dac8;margin-top:clamp(50px,7vw,90px);border-radius:34px 34px 0 0;position:relative}
+.f-band{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;background:var(--brown-2);border-radius:26px;padding:1.6rem;margin-top:-2.6rem}
+.fb{display:flex;align-items:center;gap:.9rem;min-width:0}
+.fb .sq{width:50px;height:50px;border-radius:13px;background:var(--orange);color:#fff;display:grid;place-items:center;flex:none;transition:transform .3s}
+.fb:hover .sq{transform:rotate(-8deg) scale(1.05)}
+.fb b{display:block;font-size:.95rem;color:#fff}
+.fb span{display:block;font-size:.82rem;color:#cdbfae;overflow-wrap:anywhere;line-height:1.4}
+.f-main{display:grid;grid-template-columns:1.3fr .8fr .9fr 1fr;gap:2rem;padding-block:2.4rem 2.6rem}
+.f-main h4{font-size:1rem;color:#fff;margin-bottom:1rem;letter-spacing:0}
+.f-main li{margin-bottom:.55rem;font-size:.92rem}
+.f-main li a{transition:color .2s,padding .2s}
+.f-main li a:hover{color:#ff9a6f;padding-left:4px}
+.f-brand .logo{color:#fff}
+.f-brand .logo small{color:#bfae98}
+.f-brand p{margin-top:1rem;font-size:.92rem;color:#cdbfae;max-width:34ch}
+.f-soc{display:flex;gap:.6rem;margin-top:1.2rem}
+.f-soc a{width:40px;height:40px;border-radius:10px;background:var(--orange);color:#fff;display:grid;place-items:center;transition:transform .25s,background .25s}
+.f-soc a:hover{transform:translateY(-4px);background:var(--orange-d)}
+.f-bottom{border-top:1px solid rgba(255,255,255,.12);padding-block:1.3rem;font-size:.85rem;color:#bfae98;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* inner page hero */
+.page-hero{background:var(--brown);color:#fff;margin-top:-34px;padding-top:calc(34px + clamp(44px,6vw,80px));padding-bottom:clamp(44px,6vw,80px);position:relative;overflow:hidden}
+.page-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 80% at 90% 30%,rgba(212,67,15,.34),transparent 70%)}
+.page-hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(to bottom,#000,transparent);mask-image:linear-gradient(to bottom,#000,transparent)}
+.page-hero .wrap{position:relative;z-index:1}
+.crumbs{display:flex;gap:.6rem;align-items:center;font-size:.85rem;color:#cdbfae;margin-bottom:1.2rem}
+.crumbs a:hover{color:#ff9a6f}
+.crumbs b{color:#fff;font-weight:600}
+.page-hero h1{font-size:clamp(2.3rem,5vw,4rem);margin-bottom:1rem}
+.page-hero p{color:#e4d8c7;max-width:58ch;font-size:1.08rem}
+
+/* services page */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center;padding-block:clamp(36px,5vw,64px);scroll-margin-top:20px}
+.svc+.svc{border-top:1px solid var(--line)}
+.svc.rev .svc-art{order:2}
+.svc-art{aspect-ratio:1.15/1;border-radius:28px;background:var(--g);position:relative;overflow:hidden;display:grid;place-items:center;color:#fff;isolation:isolate}
+.svc-art::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 24px);z-index:-1}
+.svc-art::after{content:"";position:absolute;width:62%;aspect-ratio:1;border-radius:50%;border:1.5px solid rgba(255,255,255,.2);box-shadow:0 0 0 38px rgba(255,255,255,.04),0 0 0 76px rgba(255,255,255,.03)}
+.svc-art .icon{width:36%;height:36%;stroke-width:1.2;position:relative;z-index:1}
+.svc-art .no{position:absolute;left:24px;bottom:18px;font-size:4rem;font-weight:800;letter-spacing:-.05em;color:rgba(255,255,255,.22)}
+.svc h2{font-size:clamp(1.7rem,3vw,2.4rem);margin-block:.8rem 1rem}
+.svc p{color:var(--muted);max-width:56ch}
+.svc .checks{margin-block:1.4rem 1.8rem}
+.svc .checks li{font-size:.96rem}
+
+/* projects */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.fchip{border:2px solid var(--line);background:transparent;color:var(--ink);font-weight:600;font-size:.9rem;padding:.55rem 1.1rem;border-radius:999px;cursor:pointer;transition:all .2s}
+.fchip:hover{border-color:var(--orange);color:var(--orange)}
+.fchip[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:#fff}
+.pj{background:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s}
+.pj:hover{transform:translateY(-6px);box-shadow:0 26px 44px -28px rgba(43,28,20,.5)}
+.pj-th{position:relative;aspect-ratio:16/10;background:var(--g);overflow:hidden;padding:18px;display:grid;align-items:end;isolation:isolate}
+.pj-th::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 20px);z-index:-1}
+.ui{background:rgba(251,248,239,.95);border-radius:12px;padding:.7rem;display:grid;gap:.45rem;transition:transform .5s;transform:translateY(14%)}
+.pj:hover .ui{transform:translateY(0)}
+.ui i{display:block;height:8px;border-radius:5px;background:var(--cream-2)}
+.ui i:nth-child(1){width:46%;background:var(--orange)}
+.ui i:nth-child(2){width:88%}
+.ui i:nth-child(3){width:64%}
+.pj-th .badge{z-index:1}
+.pj-body{padding:1.3rem 1.4rem 1.5rem;display:grid;gap:.55rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tags span{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--orange);background:rgba(212,67,15,.1);padding:.25rem .6rem;border-radius:6px}
+.pj-body h3{font-size:1.15rem}
+.pj-body p{font-size:.9rem;color:var(--muted);line-height:1.55}
+.note-band{background:var(--cream-2);border-radius:24px;padding:clamp(24px,4vw,44px);display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap;margin-top:2.4rem}
+.note-band h3{font-size:1.4rem;margin-bottom:.4rem}
+.note-band p{color:var(--muted);max-width:52ch}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(1.6rem,4vw,3.5rem);align-items:start}
+.cinfo{display:grid;gap:14px}
+.cbox{display:flex;gap:1rem;align-items:center;background:#fff;border-radius:18px;padding:1.1rem 1.2rem;min-width:0;transition:transform .3s,box-shadow .3s}
+a.cbox:hover{transform:translateX(6px);box-shadow:0 18px 34px -24px rgba(43,28,20,.6)}
+.cbox .sq{width:50px;height:50px;border-radius:13px;background:var(--orange);color:#fff;display:grid;place-items:center;flex:none}
+.cbox b{display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.cbox span{display:block;font-weight:700;overflow-wrap:anywhere}
+.form-card{background:#fff;border-radius:26px;padding:clamp(22px,3.4vw,40px);scroll-margin-top:24px}
+.form-card h2{font-size:1.7rem;margin-bottom:.5rem}
+.form-card>p{color:var(--muted);margin-bottom:1.6rem}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.field{display:grid;gap:.4rem;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-size:.82rem;font-weight:700}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:.95rem;color:var(--ink);background:var(--cream);border:2px solid transparent;border-radius:12px;padding:.8rem .95rem;transition:border-color .2s,background .2s}
+.field textarea{min-height:140px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--orange);background:#fff}
+.form-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.4rem;align-items:center}
+.form-hint{font-size:.82rem;color:var(--muted);margin-top:1rem}
+.faq{display:grid;gap:12px;max-width:860px;margin-inline:auto}
+.faq details{background:#fff;border-radius:16px;padding:0 1.3rem}
+.faq summary{list-style:none;cursor:pointer;padding:1.15rem 0;font-weight:700;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .icon{color:var(--orange);transition:transform .3s}
+.faq details[open] summary .icon{transform:rotate(180deg)}
+.faq details p{padding-bottom:1.2rem;color:var(--muted)}
+.toast{display:none;font-size:.85rem;font-weight:600;color:var(--orange)}
+.toast.show{display:inline}
+
+/* motion */
+@keyframes tick{to{transform:translateX(-50%)}}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(255,122,69,0)}100%{box-shadow:0 0 0 0 rgba(255,122,69,0)}}
+@keyframes fill{from{width:42%}to{width:78%}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1080px){
+  .pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .f-band{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .f-main{grid-template-columns:1fr 1fr}
+}
+@media (max-width:960px){
+  .nav-toggle{display:grid}
+  .nav-wrap{position:absolute;left:0;right:0;top:100%;background:var(--cream);border-radius:0 0 28px 28px;padding:1rem max(20px,env(safe-area-inset-right,0px)) 1.6rem max(20px,env(safe-area-inset-left,0px));flex-direction:column;align-items:stretch;gap:1rem;display:none;box-shadow:0 30px 40px -26px rgba(43,28,20,.5)}
+  .nav-wrap.open{display:flex}
+  .nav{flex-direction:column}
+  .dd{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;background:transparent;padding:0 0 0 .8rem;min-width:0;display:none}
+  .has-dd.open .dd{display:block}
+  .nl{width:100%;justify-content:space-between}
+  .nl.active::after{display:none}
+  .hero-grid,.split,.svc,.contact-grid,.cta{grid-template-columns:1fr}
+  .svc.rev .svc-art{order:0}
+  .hero-visual{max-width:560px}
+  .blog-grid{grid-template-columns:1fr}
+  .bcard.feat{grid-row:auto}
+  .bgrid3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .info-row{grid-template-columns:1fr}
+  .topbar .soc .lbl{display:none}
+}
+@media (max-width:800px){
+  .panels{flex-direction:column;height:auto}
+  .panel{flex:none;min-height:92px;transition:min-height .55s cubic-bezier(.3,.7,.2,1)}
+  .panel.active{min-height:350px}
+  .p-title{writing-mode:horizontal-tb;left:22px;right:22px;top:26px;font-size:1.15rem}
+  .panel .big{left:auto;right:18px;top:12px;width:72px;height:72px}
+  .p-body{right:24px}
+}
+@media (max-width:620px){
+  .why-grid,.fgrid,.bgrid3,.pgrid{grid-template-columns:1fr}
+  .f-main{grid-template-columns:1fr}
+  .f-band{grid-template-columns:1fr}
+  .mock-body{grid-template-columns:1fr}
+  .mock-side{display:none}
+  .bcard.row{flex-direction:column}
+  .bcard.row .b-art{flex:none;min-height:150px}
+  .topbar .live{font-size:.75rem}
+  .topbar .soc a:nth-child(n+2){display:none}
+  .logo small{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+
+section[id]{scroll-margin-top:12px}</style></head><body><header class="site-header">
+<div class="topbar"><div class="wrap topbar-in">
+<span class="live"><i></i>Open for new course and LMS projects</span>
+<span class="soc"><a href="https://www.upwork.com/freelancers/~01b383268f655e0b25" target="_blank" rel="noopener" aria-label="Upwork profile"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span class="lbl">Upwork</span></a><a href="https://wa.me/2349038263030?text=Hello%20Aina%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span class="lbl">WhatsApp</span></a><a href="#contact" aria-label="Contact"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span class="lbl">ainaoluwaseyi950@gmail.com</span></a></span>
+</div></div>
+<div class="wrap nav-row">
+<a class="logo" href="#top" aria-label="Aina Oluwaseyi Emmanuel, home"><span class="logo-mark"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18L12 5l8 13"/><path d="M8.5 18h7"/></svg></span><span>Aina Oluwaseyi<small>Course and LMS expert</small></span></a>
+<button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<div class="nav-wrap"><ul class="nav"><li><a class="nl active" href="#top">Home</a></li><li class="has-dd"><a class="nl" href="#services">Services <svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a><div class="dd"><a href="#course-creation"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></svg>Course Creation</a><a href="#lms-setup"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>LMS Setup</a><a href="#learning-design"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>Learning Experience Design</a><a href="#video-lessons"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg>Video Lessons</a><a href="#course-migration"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Course Migration</a><a href="#lms-support"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/></svg>LMS Support and Training</a></div></li><li><a class="nl" href="#projects">Projects</a></li><li><a class="nl" href="#blog">Blog</a></li><li><a class="nl" href="#contact">Contact</a></li></ul><a class="btn small" href="#quote"><span class="tx">Request a quote</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+</div>
+</header>
+<main>
+
+<section class="hero" id="top"><div class="wrap">
+<div class="hero-grid">
+<div class="hero-copy">
+<span class="eyebrow rise">Online course builder and LMS expert</span>
+<h1 class="rise" style="--d:.08s">I build online courses and set up LMS platforms that learners <em>finish</em>.</h1>
+<p class="lead rise" style="--d:.16s">I'm Aina Oluwaseyi Emmanuel. I plan, build and launch online courses and learning platforms for people who teach for a living. My engineering background means I plan before I build and check everything before it goes live.</p>
+<div class="hero-cta rise" style="--d:.24s"><a class="btn" href="#quote"><span class="tx">Request a quote</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="btn line on-dark" href="https://wa.me/2349038263030?text=Hello%20Aina%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener"><span class="tx">Message on WhatsApp</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+<div class="stats rise" style="--d:.32s">
+<div class="stat"><b><span class="count" data-count="" data-suffix="+">00+</span></b><span>Courses built</span></div>
+<div class="stat"><b><span class="count" data-count="" data-suffix="+">00+</span></b><span>LMS platforms set up</span></div>
+<div class="stat"><b><span class="count" data-count="" data-suffix="+">00+</span></b><span>Clients served</span></div>
+</div></div>
+<div class="hero-visual rise" style="--d:.2s" aria-hidden="true">
+<div class="mock"><div class="mock-bar"><i></i><i></i><i></i><span>yourcourse.com/learn</span></div>
+<div class="mock-body"><div class="mock-side"><h5>Course outline</h5>
+<div class="les"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Welcome</div><div class="les"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Core ideas</div><div class="les cur"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>Your first project</div><div class="les todo"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>Practice quiz</div><div class="les todo"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></svg>Certificate</div></div>
+<div class="mock-main"><div class="screen"><span class="play"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></span></div><h6>Module 3: Your first project</h6><div class="bar"><i></i></div><p>Lesson in progress</p></div></div></div>
+<div class="chip-f a"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Quiz passed</div><div class="chip-f b"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></svg>Certificate ready</div>
+</div>
+</div>
+<div class="info-row">
+<div class="info"><span class="ic"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><b>Based</b><span>Remote, working worldwide</span></div></div>
+<div class="info"><span class="ic"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><div><b>WhatsApp</b><span>+234 903 826 3030</span></div></div>
+<div class="info"><span class="ic"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><b>Email</b><span>ainaoluwaseyi950@gmail.com</span></div></div>
+</div>
+</div></section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span class="ticker-item"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></svg>Course Creation</span><span class="ticker-item"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>LMS Setup</span><span class="ticker-item"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>Learning Experience Design</span><span class="ticker-item"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg>Video Lessons</span><span class="ticker-item"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Course Migration</span><span class="ticker-item"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/></svg>LMS Support and Training</span><span class="ticker-item"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></svg>Course Creation</span><span class="ticker-item"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>LMS Setup</span><span class="ticker-item"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>Learning Experience Design</span><span class="ticker-item"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg>Video Lessons</span><span class="ticker-item"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Course Migration</span><span class="ticker-item"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/></svg>LMS Support and Training</span></div></div>
+
+<section class="section"><div class="wrap split">
+<div class="portrait reveal"><span class="mono">AE</span><img src="assets/aina.jpg" alt="Aina Oluwaseyi Emmanuel" onerror="this.remove()"><div class="tagcard"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></svg><span>Engineer turned online course builder</span></div></div>
+<div class="about-copy reveal" style="--d:.1s"><span class="eyebrow">About me</span>
+<h2>An engineer's approach to online learning</h2>
+<p>I studied and worked in structural and civil engineering before moving into digital work. That training shows in how I build courses: a clear brief, a plan with checkpoints, and a final check before anything reaches your learners. Today I run AinaDigitalHub, where I help course creators and organisations get their teaching online and keep learners coming back to finish.</p>
+<div class="why-grid"><div class="why"><span class="ic"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><div><h3>Learner-first structure</h3><p>Lessons, quizzes and pacing built around how people actually finish a course.</p></div></div><div class="why"><span class="ic"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><div><h3>Clean LMS setup</h3><p>Roles, enrolment, branding and settings configured and tested before launch.</p></div></div><div class="why"><span class="ic"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><div><h3>Plain communication</h3><p>Regular updates and straight answers, with no jargon.</p></div></div><div class="why"><span class="ic"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><div><h3>Dependable delivery</h3><p>Agreed milestones, agreed dates, and a handover you can use without me.</p></div></div><div class="why"><span class="ic"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17v4M17 19h4"/></svg></span><div><h3>Practical use of AI</h3><p>AI video and automation where they save time, never where they lower quality.</p></div></div><div class="why"><span class="ic"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></svg></span><div><h3>Engineering discipline</h3><p>Checklists and testing habits carried over from engineering work.</p></div></div></div>
+<a class="btn" href="#projects"><span class="tx">See my work</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">What I do</span><h2>Services for course creators and LMS owners</h2><p>Hover over a panel to see what each service covers.</p></div>
+<div class="panels reveal"><article class="panel g1 active" tabindex="0" aria-expanded="true"><svg class="icon big" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></svg><h3 class="p-title">Course Creation</h3>
+<div class="p-body"><div class="p-num">01</div><p>Turn what you know into a structured course with lessons, quizzes and assessments.</p><a href="#course-creation">View details <svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article><article class="panel g2" tabindex="0" aria-expanded="false"><svg class="icon big" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><h3 class="p-title">LMS Setup</h3>
+<div class="p-body"><div class="p-num">02</div><p>Set up your learning platform so enrolment, access and tracking work from day one.</p><a href="#lms-setup">View details <svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article><article class="panel g3" tabindex="0" aria-expanded="false"><svg class="icon big" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><h3 class="p-title">Learning Experience Design</h3>
+<div class="p-body"><div class="p-num">03</div><p>Pacing, practice and feedback designed so learners finish what they start.</p><a href="#learning-design">View details <svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article><article class="panel g4" tabindex="0" aria-expanded="false"><svg class="icon big" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><h3 class="p-title">Video Lessons</h3>
+<div class="p-body"><div class="p-num">04</div><p>Lesson videos that are clear to watch and quick to produce, including AI-assisted video.</p><a href="#video-lessons">View details <svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article><article class="panel g5" tabindex="0" aria-expanded="false"><svg class="icon big" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg><h3 class="p-title">Course Migration</h3>
+<div class="p-body"><div class="p-num">05</div><p>Move your courses from one platform to another without losing content or learners.</p><a href="#course-migration">View details <svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article><article class="panel g6" tabindex="0" aria-expanded="false"><svg class="icon big" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/></svg><h3 class="p-title">LMS Support and Training</h3>
+<div class="p-body"><div class="p-num">06</div><p>Ongoing help and a hands-on walkthrough so you can run your platform with confidence.</p><a href="#lms-support">View details <svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article></div>
+</div></section>
+
+<section class="section" style="background:var(--cream-2)"><div class="wrap">
+<div class="tl-head"><div class="sec-head reveal"><span class="eyebrow">My path</span><h2>From engineering to online learning</h2></div>
+<div class="tl-arrows"><button class="tl-btn" data-tl="prev" aria-label="Previous"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button class="tl-btn" data-tl="next" aria-label="Next"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div>
+<div class="tl-track"><article class="tl-card"><div class="tl-art"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></svg></div><span class="yr">20XX</span><h3>Engineering foundation</h3><p>Studied and worked in structural and civil engineering, where plans, checks and clear documentation come first.</p></article><article class="tl-card"><div class="tl-art"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><span class="yr">20XX</span><h3>Moved into digital services</h3><p>Started AinaDigitalHub and took on web design, graphics and AI video automation work.</p></article><article class="tl-card"><div class="tl-art"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c3 2.5 9 2.5 12 0v-4.5"/></svg></div><span class="yr">20XX</span><h3>Focused on online learning</h3><p>Narrowed my focus to building online courses and setting up learning platforms.</p></article><article class="tl-card"><div class="tl-art"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></svg></div><span class="yr">20XX</span><h3>Client work on Upwork</h3><p>Began taking course and LMS projects from clients through Upwork.</p></article><article class="tl-card"><div class="tl-art"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-3 1-4 3-5M14 5c3-1 5-1 6-1 0 1 0 3-1 6l-6 6-5-5z"/><circle cx="15" cy="9" r="1.5"/></svg></div><span class="yr">Now</span><h3>Taking new projects</h3><p>Open to course builds, LMS setups, migrations and support.</p></article></div>
+<div class="hero-cta" style="margin-top:1.4rem"><a class="btn line" href="https://www.upwork.com/freelancers/~01b383268f655e0b25" target="_blank" rel="noopener"><span class="tx">See my Upwork profile</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="btn" href="#quote"><span class="tx">Start a project</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+</div></section>
+
+<section class="section dark"><div class="wrap">
+<div class="sec-head center reveal"><span class="eyebrow">How a project runs</span><h2>Four steps from first message to launch</h2><p>Every project follows the same path, so you always know what comes next.</p></div>
+<div class="pgrid"><article class="pcard reveal" style="--d:0.00s"><div class="pc-top"><h3>Discover</h3><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+<div class="pc-art"><b>01</b><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></div><ul class="checks"><li>A short chat about your goals</li><li>Review of your material</li><li>Agreed scope and timeline</li></ul></article><article class="pcard reveal" style="--d:0.08s"><div class="pc-top"><h3>Design</h3><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+<div class="pc-art"><b>02</b><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></div><ul class="checks"><li>Course outline and learner path</li><li>Platform and tool choices</li><li>Your sign-off before building</li></ul></article><article class="pcard reveal" style="--d:0.16s"><div class="pc-top"><h3>Build</h3><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+<div class="pc-art"><b>03</b><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></div><ul class="checks"><li>Lessons, quizzes and media</li><li>LMS configuration</li><li>Regular previews to check</li></ul></article><article class="pcard reveal" style="--d:0.24s"><div class="pc-top"><h3>Launch</h3><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+<div class="pc-art"><b>04</b><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-3 1-4 3-5M14 5c3-1 5-1 6-1 0 1 0 3-1 6l-6 6-5-5z"/><circle cx="15" cy="9" r="1.5"/></svg></div><ul class="checks"><li>Full test with a sample learner</li><li>Handover and training</li><li>Support after go-live</li></ul></article></div>
+</div></section>
+
+
+<section class="section" id="services" style="padding-bottom:0"><div class="wrap"><div class="sec-head center reveal"><span class="eyebrow">Services</span><h2>Course and LMS services</h2><p>Everything from the first outline to a platform your learners can log into.</p></div></div></section>
+<section class="section" style="padding-top:clamp(30px,4vw,50px)"><div class="wrap"><article class="svc  reveal" id="course-creation"><div class="svc-art g1"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></svg><span class="no">01</span></div>
+<div><span class="eyebrow">Service</span><h2>Course Creation</h2><p>I take your expertise and shape it into a course with a clear outline, lesson scripts or slides, activities and quizzes. You approve the structure first, then I build.</p><ul class="checks light"><li>Course outline and learning goals</li><li>Lesson content and activity design</li><li>Quizzes and assessments</li><li>Review and revisions before launch</li></ul>
+<a class="btn" href="#quote"><span class="tx">Request a quote</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></article><article class="svc rev reveal" id="lms-setup"><div class="svc-art g2"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span class="no">02</span></div>
+<div><span class="eyebrow">Service</span><h2>LMS Setup</h2><p>I set up and configure your LMS, add your branding, create user roles and course access, and test the whole learner journey from sign-up to completion.</p><ul class="checks light"><li>Platform configuration and branding</li><li>User roles and enrolment rules</li><li>Course upload and structure</li><li>Testing the full learner journey</li></ul>
+<a class="btn" href="#quote"><span class="tx">Request a quote</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></article><article class="svc  reveal" id="learning-design"><div class="svc-art g3"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><span class="no">03</span></div>
+<div><span class="eyebrow">Service</span><h2>Learning Experience Design</h2><p>If people sign up and then drop off, the cause is usually the design. I review your course flow and fix lesson length, order, practice and feedback points.</p><ul class="checks light"><li>Course and learner review</li><li>Lesson flow and pacing fixes</li><li>Engagement and completion features</li><li>Certificates and progress tracking</li></ul>
+<a class="btn" href="#quote"><span class="tx">Request a quote</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></article><article class="svc rev reveal" id="video-lessons"><div class="svc-art g4"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><span class="no">04</span></div>
+<div><span class="eyebrow">Service</span><h2>Video Lessons</h2><p>I produce lesson videos from your scripts or slides, using AI video tools and automation where they save time. Videos come edited, captioned and ready to upload.</p><ul class="checks light"><li>Script and slide preparation</li><li>Lesson video production</li><li>Captions and clean audio</li><li>Upload and embedding in your LMS</li></ul>
+<a class="btn" href="#quote"><span class="tx">Request a quote</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></article><article class="svc  reveal" id="course-migration"><div class="svc-art g5"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg><span class="no">05</span></div>
+<div><span class="eyebrow">Service</span><h2>Course Migration</h2><p>Changing platforms is easier with a plan. I map your content, move lessons, quizzes and users, then check that everything works on the new platform.</p><ul class="checks light"><li>Content and user audit</li><li>Lesson and quiz transfer</li><li>Link and media checks</li><li>Launch support on the new platform</li></ul>
+<a class="btn" href="#quote"><span class="tx">Request a quote</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></article><article class="svc rev reveal" id="lms-support"><div class="svc-art g6"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/></svg><span class="no">06</span></div>
+<div><span class="eyebrow">Service</span><h2>LMS Support and Training</h2><p>After launch I can stay on to fix issues, update content and answer questions. I also record a walkthrough so you or your team can manage the platform yourselves.</p><ul class="checks light"><li>Admin training session</li><li>Recorded walkthrough</li><li>Updates and fixes</li><li>Help when something breaks</li></ul>
+<a class="btn" href="#quote"><span class="tx">Request a quote</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></article></div></section>
+
+<section class="section" id="projects" style="padding-bottom:0"><div class="wrap"><div class="sec-head center reveal"><span class="eyebrow">Projects</span><h2>Selected projects</h2><p>Detailed case studies are being added. Until then, my job history and client feedback are on Upwork.</p></div></div></section>
+<section class="section"><div class="wrap">
+<div class="filters reveal"><button class="fchip" data-filter="all" aria-pressed="true">All</button><button class="fchip" data-filter="course" aria-pressed="false">Course builds</button><button class="fchip" data-filter="lms" aria-pressed="false">LMS setups</button><button class="fchip" data-filter="video" aria-pressed="false">Video lessons</button></div>
+<div class="bgrid3"><article class="pj g1 reveal" data-cat="course" style="--d:0.00s"><div class="pj-th"><span class="badge">Case study coming soon</span><div class="ui"><i></i><i></i><i></i></div></div>
+<div class="pj-body"><div class="tags"><span>Course build</span><span>Platform</span><span>Year</span></div><h3>Project title goes here</h3><p>Short summary of the brief, what was built and how it turned out.</p></div></article><article class="pj g2 reveal" data-cat="lms" style="--d:0.08s"><div class="pj-th"><span class="badge">Case study coming soon</span><div class="ui"><i></i><i></i><i></i></div></div>
+<div class="pj-body"><div class="tags"><span>LMS setup</span><span>Platform</span><span>Year</span></div><h3>Project title goes here</h3><p>Short summary of the brief, what was built and how it turned out.</p></div></article><article class="pj g3 reveal" data-cat="video" style="--d:0.16s"><div class="pj-th"><span class="badge">Case study coming soon</span><div class="ui"><i></i><i></i><i></i></div></div>
+<div class="pj-body"><div class="tags"><span>Video lessons</span><span>Platform</span><span>Year</span></div><h3>Project title goes here</h3><p>Short summary of the brief, what was built and how it turned out.</p></div></article><article class="pj g4 reveal" data-cat="course" style="--d:0.00s"><div class="pj-th"><span class="badge">Case study coming soon</span><div class="ui"><i></i><i></i><i></i></div></div>
+<div class="pj-body"><div class="tags"><span>Course build</span><span>Platform</span><span>Year</span></div><h3>Project title goes here</h3><p>Short summary of the brief, what was built and how it turned out.</p></div></article><article class="pj g5 reveal" data-cat="lms" style="--d:0.08s"><div class="pj-th"><span class="badge">Case study coming soon</span><div class="ui"><i></i><i></i><i></i></div></div>
+<div class="pj-body"><div class="tags"><span>LMS setup</span><span>Platform</span><span>Year</span></div><h3>Project title goes here</h3><p>Short summary of the brief, what was built and how it turned out.</p></div></article><article class="pj g6 reveal" data-cat="video" style="--d:0.16s"><div class="pj-th"><span class="badge">Case study coming soon</span><div class="ui"><i></i><i></i><i></i></div></div>
+<div class="pj-body"><div class="tags"><span>Video lessons</span><span>Platform</span><span>Year</span></div><h3>Project title goes here</h3><p>Short summary of the brief, what was built and how it turned out.</p></div></article></div>
+<div class="note-band reveal"><div><h3>Client feedback is on Upwork</h3><p>My full job history, ratings and written reviews from past clients are on my Upwork profile.</p></div>
+<a class="btn" href="https://www.upwork.com/freelancers/~01b383268f655e0b25" target="_blank" rel="noopener"><span class="tx">Open my Upwork profile</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+</div></section>
+
+<section class="section" id="blog" style="padding-bottom:0"><div class="wrap"><div class="sec-head center reveal"><span class="eyebrow">Blog</span><h2>Notes on courses and LMS</h2><p>Articles on course design, LMS setup and video lessons. The first posts are being written.</p></div></div></section>
+<section class="section"><div class="wrap"><div class="bgrid3"><article class="bcard g1 reveal" style="--d:0.00s"><div class="b-art"><span class="badge">Coming soon</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></svg></div>
+<div class="b-body"><span class="cat">Course design</span><h3>How long should an online course be?</h3><p>A practical way to decide the number of lessons and the length of each one.</p><span class="more">Article in progress</span></div></article><article class="bcard g2 reveal" style="--d:0.08s"><div class="b-art"><span class="badge">Coming soon</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+<div class="b-body"><span class="cat">LMS</span><h3>Questions to ask before you pick an LMS</h3><p>What to check about cost, features and support before you commit to a platform.</p><span class="more">Article in progress</span></div></article><article class="bcard g3 reveal" style="--d:0.16s"><div class="b-art"><span class="badge">Coming soon</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+<div class="b-body"><span class="cat">Course design</span><h3>Course outlines that learners actually finish</h3><p>How order, pacing and small wins keep people moving through a course.</p><span class="more">Article in progress</span></div></article><article class="bcard g5 reveal" style="--d:0.00s"><div class="b-art"><span class="badge">Coming soon</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></div>
+<div class="b-body"><span class="cat">LMS</span><h3>Moving your course from one platform to another</h3><p>A checklist for migrating lessons, quizzes and learners without surprises.</p><span class="more">Article in progress</span></div></article><article class="bcard g4 reveal" style="--d:0.08s"><div class="b-art"><span class="badge">Coming soon</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></div>
+<div class="b-body"><span class="cat">Course design</span><h3>A simple quiz plan for self-paced courses</h3><p>Where to place quizzes and what to ask so they help learning.</p><span class="more">Article in progress</span></div></article><article class="bcard g6 reveal" style="--d:0.16s"><div class="b-art"><span class="badge">Coming soon</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg></div>
+<div class="b-body"><span class="cat">Video</span><h3>Using AI video to speed up lesson production</h3><p>Where AI tools save time on lesson videos and where a human touch still matters.</p><span class="more">Article in progress</span></div></article></div></div></section>
+
+<section class="section" id="contact" style="padding-bottom:0"><div class="wrap"><div class="sec-head center reveal"><span class="eyebrow">Contact</span><h2>Request a quote</h2><p>Send a few details about your project, or message me directly on WhatsApp.</p></div></div></section>
+<section class="section"><div class="wrap contact-grid">
+<div class="cinfo reveal">
+<a class="cbox" href="https://wa.me/2349038263030?text=Hello%20Aina%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener"><span class="sq"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><b>WhatsApp</b><span>+234 903 826 3030</span></span></a>
+<a class="cbox" href="mailto:ainaoluwaseyi950@gmail.com"><span class="sq"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><b>Email</b><span>ainaoluwaseyi950@gmail.com</span></span></a>
+<a class="cbox" href="https://www.upwork.com/freelancers/~01b383268f655e0b25" target="_blank" rel="noopener"><span class="sq"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span><b>Upwork</b><span>View my profile</span></span></a>
+<div class="cbox"><span class="sq"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><b>Location</b><span>Remote, working worldwide</span></span></div>
+</div>
+<div class="form-card reveal" id="quote" style="--d:.1s"><h2>Request a quote</h2><p>Fill in what you know. The button at the bottom opens WhatsApp with your details ready to send.</p>
+<form id="quote-form" autocomplete="on"><div class="fgrid">
+<div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name"></div>
+<div class="field"><label for="f-email">Your email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+<div class="field"><label for="f-type">What do you need?</label><select id="f-type"><option value="">Choose one</option><option>Course creation</option><option>LMS setup</option><option>Learning experience design</option><option>Video lessons</option><option>Course migration</option><option>LMS support and training</option><option>Something else</option></select></div>
+<div class="field"><label for="f-platform">Platform you use or want</label><input id="f-platform" type="text" placeholder="If you know it"></div>
+<div class="field full"><label for="f-time">When do you want to launch?</label><select id="f-time"><option value="">Choose one</option><option>As soon as possible</option><option>Within a month</option><option>In one to three months</option><option>No fixed date</option></select></div>
+<div class="field full"><label for="f-msg">Tell me about the project</label><textarea id="f-msg" placeholder="What are you teaching, who is it for, and where are you now?"></textarea></div>
+</div>
+<div class="form-actions"><a class="btn" id="wa-send" href="https://wa.me/2349038263030?text=Hello%20Aina%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener"><span class="tx">Send on WhatsApp</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+<button type="button" class="btn line small" data-copy="ainaoluwaseyi950@gmail.com"><span class="tx">Copy my email</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span></button><span class="toast" role="status"></span></div>
+<p class="form-hint">Nothing is stored on this page. Your details only go out when you send the WhatsApp message.</p></form></div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><div class="sec-head center reveal"><span class="eyebrow">Questions</span><h2>Before you write</h2></div><div class="faq"><details class="reveal"><summary>How does a quote work?<svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Send me the details of your project. I reply with a few questions, then share a quote and timeline once I understand what you need.</p></details><details class="reveal"><summary>What do you need from me to start?<svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Your course material or ideas, the platform you use or want to use, and any dates that matter. A rough brief is enough to begin the conversation.</p></details><details class="reveal"><summary>Can you work on the platform I already use?<svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Tell me which one in your message. If I have not worked on it before, I will say so before we start.</p></details><details class="reveal"><summary>Do you make the lesson videos too?<svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. I can produce lesson videos from your scripts or slides and upload them to your platform.</p></details></div></div></section>
+
+<section class="section"><div class="wrap"><div class="cta reveal">
+<div><span class="eyebrow">Let's work together</span>
+<h2>Got a course to build or a platform to set up?</h2>
+<p>Tell me what you have in mind. I will reply with a few questions and then a quote.</p>
+<div class="hero-cta"><a class="btn" href="#quote"><span class="tx">Request a quote</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="btn line on-dark" href="https://wa.me/2349038263030?text=Hello%20Aina%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener"><span class="tx">Message on WhatsApp</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></div>
+<div class="board"><h4><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-3 1-4 3-5M14 5c3-1 5-1 6-1 0 1 0 3-1 6l-6 6-5-5z"/><circle cx="15" cy="9" r="1.5"/></svg>Before launch</h4><ul class="checks">
+<li>Lessons reviewed and approved</li><li>Quizzes tested end to end</li><li>Enrolment and access checked</li><li>Sample learner finished the course</li><li>Admin walkthrough recorded</li></ul></div>
+</div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="f-band">
+<a class="fb" href="https://wa.me/2349038263030?text=Hello%20Aina%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener"><span class="sq"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><b>WhatsApp</b><span>+234 903 826 3030</span></span></a>
+<a class="fb" href="mailto:ainaoluwaseyi950@gmail.com"><span class="sq"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><b>Email</b><span>ainaoluwaseyi950@gmail.com</span></span></a>
+<a class="fb" href="https://www.upwork.com/freelancers/~01b383268f655e0b25" target="_blank" rel="noopener"><span class="sq"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span><b>Upwork</b><span>See my profile and reviews</span></span></a>
+<div class="fb"><span class="sq"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><b>Location</b><span>Remote, working worldwide</span></span></div>
+</div>
+<div class="f-main">
+<div class="f-brand"><a class="logo" href="#top"><span class="logo-mark"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18L12 5l8 13"/><path d="M8.5 18h7"/></svg></span><span>Aina Oluwaseyi<small>Course and LMS expert</small></span></a>
+<p>Online courses and LMS setup for people who teach for a living.</p>
+<div class="f-soc"><a href="https://www.upwork.com/freelancers/~01b383268f655e0b25" target="_blank" rel="noopener" aria-label="Upwork"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></a><a href="https://wa.me/2349038263030?text=Hello%20Aina%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a><a href="#contact" aria-label="Contact page"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></div></div>
+<div><h4>Pages</h4><ul><li><a href="#top">Home</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#blog">Blog</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="#course-creation">Course Creation</a></li><li><a href="#lms-setup">LMS Setup</a></li><li><a href="#learning-design">Learning Experience Design</a></li><li><a href="#video-lessons">Video Lessons</a></li><li><a href="#course-migration">Course Migration</a></li><li><a href="#lms-support">LMS Support and Training</a></li></ul></div>
+<div><h4>Start a project</h4><ul><li>Send a few details and I will reply with questions and a quote.</li><li style="margin-top:1rem"><a class="btn small" href="#quote"><span class="tx">Request a quote</span><span class="ar"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li></ul></div>
+</div>
+<div class="f-bottom"><span>&copy; <span id="yr">2026</span> Aina Oluwaseyi Emmanuel. All rights reserved.</span><span>Online courses and LMS setup</span></div>
+</div></footer><script>(function () {
+  var d = document, root = d.documentElement;
+  root.classList.add('js');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* mobile nav */
+  var toggle = d.querySelector('.nav-toggle'), wrap = d.querySelector('.nav-wrap');
+  if (toggle && wrap) {
+    toggle.addEventListener('click', function () {
+      var open = wrap.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+  d.querySelectorAll('.has-dd > .nl').forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      if (window.innerWidth <= 960 && b.tagName === 'BUTTON') {
+        b.parentNode.classList.toggle('open');
+      }
+    });
+  });
+
+  /* scroll reveal */
+  var rv = d.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    rv.forEach(function (el) { io.observe(el); });
+  } else {
+    rv.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* counters: only animate when a real number is set in data-count */
+  function runCount(el) {
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    if (!target || target < 1) return;
+    var suffix = el.getAttribute('data-suffix') || '';
+    if (reduce) { el.textContent = target + suffix; return; }
+    var start = null, dur = 1600;
+    function step(t) {
+      if (start === null) start = t;
+      var p = Math.min((t - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = d.querySelectorAll('.count');
+  if ('IntersectionObserver' in window) {
+    var co = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { runCount(e.target); co.unobserve(e.target); }
+      });
+    }, { threshold: 0.6 });
+    counters.forEach(function (c) { co.observe(c); });
+  } else {
+    counters.forEach(runCount);
+  }
+
+  /* service panels */
+  var panels = d.querySelectorAll('.panel');
+  function setActive(p) {
+    panels.forEach(function (x) {
+      var on = x === p;
+      x.classList.toggle('active', on);
+      x.setAttribute('aria-expanded', on ? 'true' : 'false');
+    });
+  }
+  panels.forEach(function (p) {
+    p.addEventListener('mouseenter', function () {
+      if (window.matchMedia('(hover:hover)').matches && window.innerWidth > 800) setActive(p);
+    });
+    p.addEventListener('focus', function () { setActive(p); });
+    p.addEventListener('click', function (e) {
+      if (e.target.closest('a')) return;
+      setActive(p);
+    });
+  });
+
+  /* timeline arrows */
+  var track = d.querySelector('.tl-track');
+  if (track) {
+    d.querySelectorAll('[data-tl]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var dir = b.getAttribute('data-tl') === 'next' ? 1 : -1;
+        var card = track.querySelector('.tl-card');
+        var w = card ? card.getBoundingClientRect().width + 22 : 320;
+        track.scrollBy({ left: dir * w, behavior: reduce ? 'auto' : 'smooth' });
+      });
+    });
+  }
+
+  /* project filters */
+  var chips = d.querySelectorAll('.fchip');
+  if (chips.length) {
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        var f = c.getAttribute('data-filter');
+        chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+        d.querySelectorAll('.pj').forEach(function (p) {
+          p.hidden = !(f === 'all' || p.getAttribute('data-cat') === f);
+        });
+      });
+    });
+  }
+
+  /* contact form: builds a WhatsApp message, nothing is sent from the page itself */
+  var wa = d.getElementById('wa-send');
+  var form = d.getElementById('quote-form');
+  if (wa && form) {
+    var num = '2349038263030';
+    var build = function () {
+      var v = function (id) { var el = d.getElementById(id); return el && el.value ? el.value.trim() : ''; };
+      var lines = ['Hello Aina, I would like a quote.'];
+      if (v('f-name')) lines.push('Name: ' + v('f-name'));
+      if (v('f-email')) lines.push('Email: ' + v('f-email'));
+      if (v('f-type')) lines.push('Project: ' + v('f-type'));
+      if (v('f-platform')) lines.push('Platform: ' + v('f-platform'));
+      if (v('f-time')) lines.push('Timeline: ' + v('f-time'));
+      if (v('f-msg')) lines.push('Details: ' + v('f-msg'));
+      wa.href = 'https://wa.me/' + num + '?text=' + encodeURIComponent(lines.join('\n'));
+    };
+    form.addEventListener('input', build);
+    form.addEventListener('change', build);
+    form.addEventListener('submit', function (e) { e.preventDefault(); });
+    build();
+  }
+
+  /* copy email */
+  d.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var text = b.getAttribute('data-copy');
+      var t = d.querySelector('.toast');
+      var ok = function () { if (t) { t.textContent = 'Email address copied'; t.classList.add('show'); setTimeout(function () { t.classList.remove('show'); }, 2200); } };
+      var fail = function () { if (t) { t.textContent = text; t.classList.add('show'); } };
+      try {
+        navigator.clipboard.writeText(text).then(ok, fail);
+      } catch (err) { fail(); }
+    });
+  });
+
+  var y = d.getElementById('yr');
+  if (y) y.textContent = new Date().getFullYear();
+})();
+</script></body></html>
